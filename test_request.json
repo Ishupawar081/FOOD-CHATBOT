@@ -1,0 +1,18 @@
+{
+  "responseId": "test123",
+  "queryResult": {
+    "queryText": "hi",
+    "intent": {
+      "displayName": "Default Welcome Intent"
+    },
+    "parameters": {},
+    "outputContexts": [
+      {
+        "name": "projects/demo/agent/sessions/testsession/contexts/ongoing-tracking",
+        "lifespanCount": 5,
+        "parameters": {}
+      }
+    ]
+  },
+  "session": "projects/demo/agent/sessions/testsession"
+}
